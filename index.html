@@ -4,40 +4,40 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Amaya Exchange</title>
-
+ 
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#0B6B4F">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-touch-icon" href="icons/icon-192.png">
-
+ 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&display=swap" rel="stylesheet">
-
+ 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-
+ 
 html,body{
   width:100%;
   height:100%
 }
-
+ 
 body{
   background:#F0F4F8;
   color:#111827;
   font-family:Arial,sans-serif;
   overflow:hidden
 }
-
+ 
 button,input,select{
   font-family:inherit
 }
-
+ 
 .hidden{
   display:none!important
 }
-
+ 
 /* App */
 .app{
   width:100%;
@@ -46,7 +46,7 @@ button,input,select{
   flex-direction:column;
   overflow:hidden
 }
-
+ 
 /* =========================================================
    HEADER
 ========================================================= */
@@ -55,7 +55,7 @@ button,input,select{
   padding:8px 10px 4px;
   background:#F0F4F8
 }
-
+ 
 .header-inner{
   background:#F0F4F8;
   border-radius:16px;
@@ -64,14 +64,14 @@ button,input,select{
     8px 8px 20px rgba(163,177,198,.4),
     -8px -8px 20px rgba(255,255,255,.9)
 }
-
+ 
 .header-row{
   display:flex;
   align-items:center;
   justify-content:space-between;
   gap:10px
 }
-
+ 
 .header-left{
   display:flex;
   align-items:center;
@@ -79,7 +79,7 @@ button,input,select{
   flex:1;
   min-width:0
 }
-
+ 
 .header-logo{
   width:44px;
   height:44px;
@@ -96,7 +96,7 @@ button,input,select{
     inset 0 1px 0 rgba(255,255,255,.5);
   overflow:hidden
 }
-
+ 
 .header-logo-inner{
   width:38px;
   height:38px;
@@ -109,7 +109,7 @@ button,input,select{
     inset 0 1px 2px rgba(255,255,255,.25),
     0 1px 3px rgba(11,107,79,.3)
 }
-
+ 
 .header-logo-currency{
   color:#FBBF24;
   font-size:22px;
@@ -119,12 +119,12 @@ button,input,select{
     0 1px 2px rgba(0,0,0,.3),
     0 0 8px rgba(251,191,36,.4)
 }
-
+ 
 .header-text{
   min-width:0;
   flex:1
 }
-
+ 
 .header-title{
   font-family:'Playfair Display',Georgia,serif;
   font-weight:800;
@@ -139,7 +139,7 @@ button,input,select{
     1px 1px 0 rgba(11,107,79,.25),
     2px 2px 0 rgba(11,107,79,.15)
 }
-
+ 
 .header-sub{
   margin-top:3px;
   color:#64748B;
@@ -150,13 +150,13 @@ button,input,select{
   overflow:hidden;
   text-overflow:ellipsis
 }
-
+ 
 .header-actions{
   display:flex;
   gap:6px;
   flex-shrink:0
 }
-
+ 
 .header-button{
   height:32px;
   padding:0 11px;
@@ -168,57 +168,57 @@ button,input,select{
   transition:all .15s ease;
   white-space:nowrap
 }
-
+ 
 .header-button.contact-button{
   color:#0B6B4F;
   box-shadow:
     2px 2px 6px rgba(163,177,198,.5),
     -2px -2px 6px rgba(255,255,255,.9)
 }
-
+ 
 .header-button.header-logout{
   color:#DC2626;
   box-shadow:
     2px 2px 6px rgba(163,177,198,.5),
     -2px -2px 6px rgba(255,255,255,.9)
 }
-
+ 
 .header-button:active{
   box-shadow:
     inset 2px 2px 4px rgba(163,177,198,.5),
     inset -2px -2px 4px rgba(255,255,255,.9)
 }
-
+ 
 .container{
   width:100%;
   padding:4px 9px 9px
 }
-
+ 
 #loginPage{
   flex:1;
   overflow-y:auto
 }
-
+ 
 .card{
   background:#fff;
   border-radius:15px;
   padding:17px;
   box-shadow:0 2px 10px rgba(0,0,0,.04)
 }
-
+ 
 .login-title{
   font-size:20px;
   font-weight:700;
   margin-bottom:5px
 }
-
+ 
 .login-sub{
   font-size:13px;
   line-height:1.4;
   color:#777;
   margin-bottom:16px
 }
-
+ 
 label{
   display:block;
   font-size:13px;
@@ -226,7 +226,7 @@ label{
   color:#374151;
   margin:12px 0 6px
 }
-
+ 
 input{
   width:100%;
   height:47px;
@@ -238,11 +238,11 @@ input{
   font-size:16px;
   outline:none
 }
-
+ 
 input:focus{
   border-color:#111827
 }
-
+ 
 button{
   width:100%;
   height:47px;
@@ -253,11 +253,11 @@ button{
   font-weight:700;
   margin-top:17px
 }
-
+ 
 button:disabled{
   opacity:.55
 }
-
+ 
 #customerPage{
   flex:1;
   min-height:0;
@@ -265,7 +265,7 @@ button:disabled{
   flex-direction:column;
   overflow:hidden
 }
-
+ 
 .customer-filter-row{
   flex-shrink:0;
   display:flex;
@@ -274,7 +274,7 @@ button:disabled{
   width:100%;
   margin-bottom:5px
 }
-
+ 
 .filter-box{
   flex:.85;
   min-width:0;
@@ -289,7 +289,7 @@ button:disabled{
   outline:none;
   box-shadow:0 2px 5px rgba(0,0,0,.05)
 }
-
+ 
 .customer-name-card{
   flex:1.25;
   min-width:0;
@@ -308,7 +308,7 @@ button:disabled{
   overflow:hidden;
   box-shadow:0 2px 5px rgba(0,0,0,.05)
 }
-
+ 
 .customer-name-info{
   display:flex;
   flex-direction:column;
@@ -318,7 +318,7 @@ button:disabled{
   flex:1;
   overflow:hidden
 }
-
+ 
 #customerNameText{
   width:100%;
   font-size:13px;
@@ -326,7 +326,7 @@ button:disabled{
   overflow:hidden;
   text-overflow:ellipsis
 }
-
+ 
 #customerPhone{
   width:100%;
   margin-top:1px;
@@ -336,7 +336,7 @@ button:disabled{
   overflow:hidden;
   text-overflow:ellipsis
 }
-
+ 
 .refresh-inline{
   width:28px;
   height:28px;
@@ -357,21 +357,21 @@ button:disabled{
   margin-top:0;
   padding:0
 }
-
+ 
 .refresh-inline:hover{
   color:#16A34A
 }
-
+ 
 .refresh-inline:active{
   box-shadow:
     inset 2px 2px 4px rgba(163,177,198,.4),
     inset -2px -2px 4px rgba(255,255,255,.9)
 }
-
+ 
 .refresh-inline.spinning svg{
   animation:spin .8s linear infinite
 }
-
+ 
 .refresh-inline svg{
   width:13px;
   height:13px;
@@ -381,12 +381,12 @@ button:disabled{
   stroke-linecap:round;
   stroke-linejoin:round
 }
-
+ 
 @keyframes spin{
   from{transform:rotate(0deg)}
   to{transform:rotate(360deg)}
 }
-
+ 
 .balance-rate-row{
   flex-shrink:0;
   display:flex;
@@ -405,7 +405,7 @@ button:disabled{
   position:relative;
   overflow:visible
 }
-
+ 
 .balance-box{
   flex:1;
   min-width:0;
@@ -417,7 +417,7 @@ button:disabled{
   position:relative;
   overflow:visible
 }
-
+ 
 .warning-box{
   display:flex;
   align-items:center;
@@ -431,7 +431,7 @@ button:disabled{
   border-radius:10px;
   box-shadow:0 4px 12px rgba(22,163,74,.12)
 }
-
+ 
 .warning-icon{
   width:24px;
   height:24px;
@@ -447,7 +447,7 @@ button:disabled{
   box-shadow:0 2px 6px rgba(220,38,38,.4);
   animation:pulseIcon 2s ease-in-out infinite
 }
-
+ 
 @keyframes pulseIcon{
   0%,100%{
     box-shadow:0 2px 6px rgba(220,38,38,.4), 0 0 0 0 rgba(220,38,38,.4)
@@ -456,7 +456,7 @@ button:disabled{
     box-shadow:0 2px 6px rgba(220,38,38,.4), 0 0 0 6px rgba(220,38,38,0)
   }
 }
-
+ 
 .warning-content{
   display:flex;
   flex-direction:column;
@@ -464,7 +464,7 @@ button:disabled{
   min-width:0;
   flex:1
 }
-
+ 
 .warning-label{
   color:#1E293B;
   font-size:7.5px;
@@ -474,7 +474,7 @@ button:disabled{
   text-shadow:0 1px 0 rgba(255,255,255,.8);
   line-height:1
 }
-
+ 
 .warning-value{
   color:#B91C1C;
   font-size:16px;
@@ -485,7 +485,7 @@ button:disabled{
   gap:3px;
   line-height:1
 }
-
+ 
 .warning-kd{
   color:#991B1B;
   font-size:9px;
@@ -493,7 +493,7 @@ button:disabled{
   margin-left:2px;
   letter-spacing:.3px
 }
-
+ 
 .rate-box{
   flex:1;
   min-width:0;
@@ -507,7 +507,7 @@ button:disabled{
   border:0;
   box-shadow:none
 }
-
+ 
 .rate-input{
   width:100%;
   max-width:155px;
@@ -525,12 +525,12 @@ button:disabled{
     inset 2px 2px 4px rgba(163,177,198,.5),
     inset -2px -2px 4px rgba(255,255,255,.9)
 }
-
+ 
 .rate-input::placeholder{
   color:#94a3b8;
   font-weight:500
 }
-
+ 
 .rate-input:focus{
   background:#fff;
   box-shadow:
@@ -538,7 +538,7 @@ button:disabled{
     inset 2px 2px 4px rgba(163,177,198,.3),
     inset -2px -2px 4px rgba(255,255,255,.8)
 }
-
+ 
 .rate-popup{
   position:absolute;
   left:-5px;
@@ -562,42 +562,42 @@ button:disabled{
   box-shadow:0 5px 16px rgba(0,0,0,.18);
   z-index:50
 }
-
+ 
 .rate-popup.show{
   opacity:1;
   visibility:visible;
   transform:translateY(0)
 }
-
+ 
 .rate-popup-left{
   min-width:0
 }
-
+ 
 .rate-popup-label{
   color:#aeb8c7;
   font-size:8px;
   line-height:1;
   margin-bottom:2px
 }
-
+ 
 .rate-popup-amount{
   font-size:13px;
   font-weight:700;
   white-space:nowrap
 }
-
+ 
 .rate-popup-right{
   text-align:right;
   flex-shrink:0
 }
-
+ 
 .rate-popup-kd{
   font-size:17px;
   font-weight:800;
   line-height:1;
   white-space:nowrap
 }
-
+ 
 .rate-popup::after{
   content:"";
   position:absolute;
@@ -608,7 +608,7 @@ button:disabled{
   background:#111827;
   transform:rotate(45deg)
 }
-
+ 
 /* =========================================================
    ★ DUE REMINDER POPUP (কার্ডের উপরে, লেখার সাইজের সমান)
 ========================================================= */
@@ -638,7 +638,7 @@ button:disabled{
     visibility .28s ease;
   pointer-events:none;
 }
-
+ 
 .due-reminder-popup.show{
   opacity:1;
   visibility:visible;
@@ -646,7 +646,7 @@ button:disabled{
   pointer-events:auto;
   animation:duePulse 2.5s ease-in-out infinite;
 }
-
+ 
 @keyframes duePulse{
   0%,100%{
     box-shadow:
@@ -661,7 +661,7 @@ button:disabled{
       inset 0 1px 0 rgba(255,255,255,.18)
   }
 }
-
+ 
 /* তীরচিহ্নটি নিচের দিকে (কার্ডের দিকে) */
 .due-reminder-popup::before{
   content:"";
@@ -674,7 +674,7 @@ button:disabled{
   transform:rotate(45deg);
   border-radius:0 0 2px 0;
 }
-
+ 
 .due-reminder-icon{
   width:24px;
   height:24px;
@@ -689,7 +689,7 @@ button:disabled{
   animation:bellShake 3s ease-in-out infinite;
   box-shadow:0 1px 5px rgba(0,0,0,.15)
 }
-
+ 
 @keyframes bellShake{
   0%,85%,100%{transform:rotate(0deg)}
   88%{transform:rotate(-14deg)}
@@ -697,7 +697,7 @@ button:disabled{
   94%{transform:rotate(-9deg)}
   97%{transform:rotate(9deg)}
 }
-
+ 
 .due-reminder-text{
   font-size:10.5px;
   font-weight:800;
@@ -709,7 +709,7 @@ button:disabled{
   min-width:0;
   white-space:nowrap; /* লেখা যাতে ভেঙে ৩ লাইন না হয় */
 }
-
+ 
 .notice{
   flex-shrink:0;
   background:#fff9e9;
@@ -718,21 +718,21 @@ button:disabled{
   padding:8px 10px;
   margin-bottom:8px
 }
-
+ 
 .notice-title{
   font-size:11px;
   font-weight:700;
   color:#5f4a10;
   margin-bottom:3px
 }
-
+ 
 .notice-text{
   font-size:12px;
   line-height:1.4;
   color:#625b46;
   white-space:pre-wrap
 }
-
+ 
 /* =========================================================
    TRANSACTIONS
 ========================================================= */
@@ -744,14 +744,14 @@ button:disabled{
   gap:8px;
   margin:2px 0 4px
 }
-
+ 
 .transaction-history-title{
   font-size:10px;
   font-weight:800;
   color:#64748b;
   margin:0
 }
-
+ 
 .select-mode-btn{
   height:26px;
   padding:0 11px;
@@ -771,27 +771,27 @@ button:disabled{
   width:auto;
   line-height:1
 }
-
+ 
 .select-mode-btn::before{
   content:"☑";
   font-size:11px;
   line-height:1
 }
-
+ 
 .select-mode-btn:active{
   box-shadow:inset 2px 2px 4px rgba(163,177,198,.5),inset -2px -2px 4px rgba(255,255,255,.9)
 }
-
+ 
 .select-mode-btn.active{
   background:linear-gradient(135deg,#0B6B4F 0%,#0F9D58 100%);
   color:#fff;
   box-shadow:0 3px 10px rgba(11,107,79,.4),inset 0 1px 0 rgba(255,255,255,.2)
 }
-
+ 
 .select-mode-btn.active::before{
   content:"✓"
 }
-
+ 
 .transactions-scroll{
   flex:1;
   min-height:0;
@@ -802,7 +802,7 @@ button:disabled{
   overscroll-behavior:contain;
   padding-bottom:90px
 }
-
+ 
 .transaction{
   position:relative;
   width:100%;
@@ -822,43 +822,43 @@ button:disabled{
   -webkit-user-select:none;
   -webkit-tap-highlight-color:transparent
 }
-
+ 
 .transaction.paid-type{
   background:#FFF7F7;
   border-color:#FDE1E1;
   border-left-color:#DC2626
 }
-
+ 
 .transaction.cash-type{
   background:#F5F3FF;
   border-color:#E9D5FF;
   border-left-color:#7C3AED
 }
-
+ 
 body.select-mode-on .transaction{
   cursor:pointer;
 }
-
+ 
 body.select-mode-on .transaction:hover{
   transform:translateX(2px);
   box-shadow:0 3px 10px rgba(11,107,79,.12)
 }
-
+ 
 body.select-mode-on .transaction .select-check{
   display:flex;
 }
-
+ 
 body.select-mode-on .transaction .transaction-right{
   padding-right:26px;
 }
-
+ 
 .transaction.selected{
   border-left-color:#0B6B4F !important;
   background:#ECFDF5 !important;
   box-shadow:0 0 0 2px rgba(11,107,79,.35),0 4px 12px rgba(11,107,79,.18) !important;
   transform:scale(1.008)
 }
-
+ 
 .transaction .select-check{
   display:none;
   position:absolute;
@@ -879,14 +879,14 @@ body.select-mode-on .transaction .transaction-right{
   z-index:2;
   line-height:1
 }
-
+ 
 .transaction.selected .select-check{
   background:#0B6B4F;
   border-color:#0B6B4F;
   color:#fff;
   box-shadow:0 2px 6px rgba(11,107,79,.45)
 }
-
+ 
 .transaction-date{
   display:flex;
   flex-direction:column;
@@ -900,7 +900,7 @@ body.select-mode-on .transaction .transaction-right{
   font-size:inherit;
   margin:0
 }
-
+ 
 .transaction-date .d{
   font-size:16px;
   font-weight:900;
@@ -909,7 +909,7 @@ body.select-mode-on .transaction .transaction-right{
   line-height:1;
   display:block
 }
-
+ 
 .transaction-date .m{
   font-size:9px;
   font-weight:800;
@@ -920,7 +920,7 @@ body.select-mode-on .transaction .transaction-right{
   line-height:1;
   display:block
 }
-
+ 
 .transaction-date .y{
   font-size:7.5px;
   font-weight:800;
@@ -930,15 +930,15 @@ body.select-mode-on .transaction .transaction-right{
   line-height:1;
   display:block
 }
-
+ 
 .transaction.paid-type .transaction-date .d{color:#B91C1C}
 .transaction.paid-type .transaction-date .m{color:#DC2626}
 .transaction.paid-type .transaction-date .y{color:#d08a8a}
-
+ 
 .transaction.cash-type .transaction-date .d{color:#6D28D9}
 .transaction.cash-type .transaction-date .m{color:#7C3AED}
 .transaction.cash-type .transaction-date .y{color:#a78bfa}
-
+ 
 .transaction-line{
   width:1px;
   height:36px;
@@ -951,14 +951,14 @@ body.select-mode-on .transaction .transaction-right{
   );
   align-self:center
 }
-
+ 
 .transaction-mid{
   display:flex;
   flex-direction:column;
   gap:3px;
   min-width:0
 }
-
+ 
 .transaction-amt{
   font-size:14px;
   font-weight:900;
@@ -968,10 +968,10 @@ body.select-mode-on .transaction .transaction-right{
   line-height:1;
   display:block
 }
-
+ 
 .transaction.paid-type .transaction-amt{color:#DC2626}
 .transaction.cash-type .transaction-amt{color:#7C3AED}
-
+ 
 .transaction-note-text-full{
   font-size:10px;
   color:#6B7280;
@@ -981,7 +981,7 @@ body.select-mode-on .transaction .transaction-right{
   text-overflow:ellipsis;
   display:block
 }
-
+ 
 .transaction-pills-row{
   display:flex;
   flex-wrap:wrap;
@@ -990,7 +990,7 @@ body.select-mode-on .transaction .transaction-right{
   align-items:center;
   max-width:100%
 }
-
+ 
 .balance-pill{
   font-size:9.5px;
   font-weight:800;
@@ -1017,7 +1017,7 @@ body.select-mode-on .transaction .transaction-right{
   background:#EDE9FE;
   color:#6D28D9
 }
-
+ 
 .desc-pill{
   font-size:9.5px;
   color:#374151;
@@ -1039,7 +1039,7 @@ body.select-mode-on .transaction .transaction-right{
   content:"👤 ";
   font-size:8.5px
 }
-
+ 
 .transaction-right{
   text-align:right;
   display:flex;
@@ -1048,7 +1048,7 @@ body.select-mode-on .transaction .transaction-right{
   align-items:flex-end;
   transition:padding-right .18s ease
 }
-
+ 
 .type-label{
   display:inline-flex;
   align-items:center;
@@ -1057,7 +1057,7 @@ body.select-mode-on .transaction .transaction-right{
   font-weight:800;
   white-space:nowrap
 }
-
+ 
 .type-label:before{
   content:"";
   width:5px;
@@ -1065,7 +1065,7 @@ body.select-mode-on .transaction .transaction-right{
   border-radius:50%;
   flex-shrink:0
 }
-
+ 
 .type-label.due{
   color:#166534
 }
@@ -1073,7 +1073,7 @@ body.select-mode-on .transaction .transaction-right{
   background:#16A34A;
   box-shadow:0 0 0 2px rgba(22,163,74,.15)
 }
-
+ 
 .type-label.payment{
   color:#B91C1C
 }
@@ -1081,7 +1081,7 @@ body.select-mode-on .transaction .transaction-right{
   background:#DC2626;
   box-shadow:0 0 0 2px rgba(220,38,38,.15)
 }
-
+ 
 .type-label.cash{
   color:#7C3AED
 }
@@ -1089,7 +1089,7 @@ body.select-mode-on .transaction .transaction-right{
   background:#7C3AED;
   box-shadow:0 0 0 2px rgba(124,58,237,.15)
 }
-
+ 
 .premium-pin{
   display:inline-flex;
   align-items:center;
@@ -1109,13 +1109,13 @@ body.select-mode-on .transaction .transaction-right{
     inset 0 1px 0 rgba(255,255,255,.15);
   border:1px solid rgba(11,107,79,.6)
 }
-
+ 
 .premium-pin:before{
   content:"🔑";
   font-size:10px;
   filter:brightness(1.3)
 }
-
+ 
 .premium-pin .lbl{
   font-size:10px;
   font-weight:700;
@@ -1124,14 +1124,14 @@ body.select-mode-on .transaction .transaction-right{
   color:#fff;
   text-transform:uppercase
 }
-
+ 
 .premium-pin .dash{
   font-size:11px;
   font-weight:400;
   opacity:.85;
   margin:0 1px
 }
-
+ 
 .premium-pin .num{
   font-size:10px;
   font-weight:800;
@@ -1140,7 +1140,7 @@ body.select-mode-on .transaction .transaction-right{
   font-family:inherit;
   text-shadow:0 1px 0 rgba(0,0,0,.15)
 }
-
+ 
 .premium-pin.cash{
   background:linear-gradient(
     135deg,
@@ -1153,7 +1153,7 @@ body.select-mode-on .transaction .transaction-right{
     0 2px 6px rgba(109,40,217,.35),
     inset 0 1px 0 rgba(255,255,255,.15)
 }
-
+ 
 .message{
   width:100%;
   text-align:center;
@@ -1161,15 +1161,15 @@ body.select-mode-on .transaction .transaction-right{
   margin-top:7px;
   font-size:11px
 }
-
+ 
 .error{
   color:#dc2626
 }
-
+ 
 .loading{
   color:#777
 }
-
+ 
 .footer{
   flex-shrink:0;
   text-align:center;
@@ -1177,7 +1177,7 @@ body.select-mode-on .transaction .transaction-right{
   color:#9ca3af;
   font-size:9px
 }
-
+ 
 /* =========================================================
    ★ SELECT POPUP (Final)
 ========================================================= */
@@ -1199,20 +1199,20 @@ body.select-mode-on .transaction .transaction-right{
   max-width:calc(100vw - 32px);
   cursor:pointer;
 }
-
+ 
 .mini-popup.show{
   opacity:1;
   visibility:visible;
   transform:translateX(-50%) translateY(0)
 }
-
+ 
 .popup-info{
   display:flex;
   align-items:center;
   justify-content:space-between;
   gap:12px
 }
-
+ 
 .popup-left{
   display:flex;
   align-items:center;
@@ -1220,7 +1220,7 @@ body.select-mode-on .transaction .transaction-right{
   min-width:0;
   flex:1
 }
-
+ 
 .popup-icon{
   width:26px;
   height:26px;
@@ -1243,9 +1243,9 @@ body.select-mode-on .transaction .transaction-right{
   color:#fff;
   box-shadow:0 2px 8px rgba(245,158,11,.5);
 }
-
+ 
 .popup-text{min-width:0}
-
+ 
 .popup-total{
   font-size:16px;
   font-weight:900;
@@ -1255,14 +1255,14 @@ body.select-mode-on .transaction .transaction-right{
 }
 .popup-total.confirm{color:#4ADE80}
 .popup-total.warning{color:#F59E0B}
-
+ 
 .popup-total small{
   font-size:10px;
   font-weight:700;
   color:#94A3B8;
   margin-left:2px
 }
-
+ 
 .popup-count{
   font-size:10px;
   color:#94A3B8;
@@ -1270,7 +1270,7 @@ body.select-mode-on .transaction .transaction-right{
   margin-top:2px;
   line-height:1
 }
-
+ 
 .popup-right-side{
   display:flex;
   align-items:center;
@@ -1278,7 +1278,7 @@ body.select-mode-on .transaction .transaction-right{
   flex-shrink:0;
   transition:opacity .2s ease;
 }
-
+ 
 .popup-badge{
   font-size:8px;
   font-weight:900;
@@ -1291,7 +1291,7 @@ body.select-mode-on .transaction .transaction-right{
   display:inline-flex;
   align-items:center;
 }
-
+ 
 .popup-badge.warning{
   background:linear-gradient(135deg,#F59E0B,#D97706);
   color:#fff;
@@ -1299,7 +1299,7 @@ body.select-mode-on .transaction .transaction-right{
     0 2px 6px rgba(245,158,11,.5),
     0 0 0 1px rgba(245,158,11,.15);
 }
-
+ 
 .popup-badge.confirm{
   background:linear-gradient(135deg,#4ADE80,#16A34A);
   color:#fff;
@@ -1307,7 +1307,7 @@ body.select-mode-on .transaction .transaction-right{
     0 2px 6px rgba(74,222,128,.5),
     0 0 0 1px rgba(74,222,128,.15);
 }
-
+ 
 .mini-popup.expanded .popup-badge{
   opacity:0;
   transform:scale(.8);
@@ -1316,7 +1316,7 @@ body.select-mode-on .transaction .transaction-right{
   padding:0;
   overflow:hidden;
 }
-
+ 
 .popup-expand{
   color:#94A3B8;
   font-size:14px;
@@ -1325,24 +1325,24 @@ body.select-mode-on .transaction .transaction-right{
   flex-shrink:0;
   line-height:1
 }
-
+ 
 .mini-popup.expanded .popup-expand{
   transform:rotate(180deg)
 }
-
+ 
 .popup-menu{
   max-height:0;
   overflow:hidden;
   transition:max-height .3s ease,margin-top .25s ease;
 }
-
+ 
 .mini-popup.expanded .popup-menu{
   max-height:400px;
   margin-top:10px;
   border-top:1px solid rgba(255,255,255,.12);
   padding-top:10px;
 }
-
+ 
 .popup-status{
   border-radius:10px;
   padding:12px;
@@ -1351,56 +1351,56 @@ body.select-mode-on .transaction .transaction-right{
   align-items:flex-start;
   gap:9px;
 }
-
+ 
 .popup-status.warning{
   background:linear-gradient(135deg,rgba(245,158,11,.15),rgba(245,158,11,.08));
   border:1px solid rgba(245,158,11,.4);
   border-left:3px solid #F59E0B;
 }
-
+ 
 .popup-status.confirm{
   background:linear-gradient(135deg,rgba(74,222,128,.15),rgba(74,222,128,.08));
   border:1px solid rgba(74,222,128,.4);
   border-left:3px solid #4ADE80;
 }
-
+ 
 .popup-status-icon{
   font-size:18px;
   line-height:1;
   flex-shrink:0;
   margin-top:1px;
 }
-
+ 
 .popup-status.warning .popup-status-icon{color:#F59E0B}
 .popup-status.confirm .popup-status-icon{color:#4ADE80}
-
+ 
 .popup-status-content{
   flex:1;
   min-width:0
 }
-
+ 
 .popup-status-title{
   font-size:12px;
   font-weight:900;
   line-height:1.2;
   margin-bottom:4px;
 }
-
+ 
 .popup-status.warning .popup-status-title{color:#FCD34D}
 .popup-status.confirm .popup-status-title{color:#4ADE80}
-
+ 
 .popup-status-desc{
   font-size:10.5px;
   color:#CBD5E1;
   line-height:1.4;
   font-weight:600;
 }
-
+ 
 .popup-status-desc b{
   color:#fff;
   font-weight:800
 }
-
+ 
 .popup-menu-btn{
   width:100%;
   height:36px;
@@ -1418,15 +1418,15 @@ body.select-mode-on .transaction .transaction-right{
   margin-bottom:6px;
   transition:background .12s ease;
 }
-
+ 
 .popup-menu-btn:last-child{margin-bottom:0}
 .popup-menu-btn:active{background:rgba(255,255,255,.18)}
 .popup-menu-btn.danger{color:#FCA5A5;background:rgba(220,38,38,.15)}
 .popup-menu-btn.success{background:#16A34A;color:#fff}
-
+ 
 /* Small Phone */
 @media(max-width:360px){
-
+ 
   .header{padding:10px 10px 12px}
   .header-inner{padding:12px 13px}
   .header-logo{width:40px;height:40px}
@@ -1481,7 +1481,7 @@ body.select-mode-on .transaction .transaction-right{
   .due-reminder-icon{width:22px;height:22px;font-size:12px}
   .due-reminder-text{font-size:9.5px;}
 }
-
+ 
 @media(max-width:330px){
   .header-logo{width:36px;height:36px}
   .header-logo-inner{width:30px;height:30px}
@@ -1505,13 +1505,45 @@ body.select-mode-on .transaction .transaction-right{
   .due-reminder-icon{width:20px;height:20px;font-size:11px}
   .due-reminder-text{font-size:9px;}
 }
+ 
+/* =========================================================
+   ★ NOTICE (সবার উপরে) ★
+========================================================= */
+.cn-list{flex-shrink:0;max-height:45%;overflow-y:auto;overscroll-behavior:contain;margin-bottom:8px}
+.cn{display:flex;align-items:center;gap:8px;padding:10px 12px;background:#FEF3C7;border:1px solid #FCD34D;border-radius:12px;color:#78350F}
+.cn+.cn{margin-top:6px}
+.cn.urgent{background:#B91C1C;border-color:#991B1B;color:#fff}
+.cn p{flex:1;min-width:0;font-size:14px;font-weight:700;line-height:1.5;overflow-wrap:anywhere;white-space:pre-line;}
+.cn button{width:36px;height:36px;margin:0 -4px 0 0;border:0;border-radius:9px;background:rgba(120,53,15,.12);color:inherit;font-size:14px;font-weight:800;flex-shrink:0}
+.cn.urgent button{background:rgba(255,255,255,.2)}
+/* ঘণ্টা: সরিয়ে রাখা নোটিস আবার দেখার বোতাম, Contact-এর পাশে */
+.header-button{width:auto;flex:none}
+.header-button.cn-bell{width:31px;border-radius:50%;padding:0;background:#FDE68A;color:#78350F;animation:cnPulse 2.2s ease-out infinite}
+.cn-bell i{display:block;font-style:normal;font-size:16px;line-height:31px;animation:bellShake 2.2s ease-in-out infinite}
+.cn-bell b{position:absolute;top:-6px;right:-5px;z-index:1;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:#DC2626;color:#fff;font-size:11px;line-height:17px;text-align:center}
+@keyframes cnPulse{0%{box-shadow:0 0 0 0 rgba(245,158,11,.7)}60%,100%{box-shadow:0 0 0 7px rgba(245,158,11,0)}}
+@media (prefers-reduced-motion:reduce){.header-button.cn-bell,.cn-bell i{animation:none}}
+/* বাকির রিমাইন্ডার: ডিজাইন মূলটাই থাকে।
+   below = সবসময় থাকলে বা লেখা বেশি লম্বা হলে একই বাবল কার্ডের নিচে বসে, যাতে ফিল্টার না ঢাকে */
+.due-reminder-text{white-space:pre-line;overflow-wrap:anywhere}
+.due-reminder-popup.below{position:relative;bottom:0;max-width:calc(100% - 20px);flex-shrink:0;margin:4px 0 8px;z-index:1}
+.due-reminder-popup.below:not(.show){display:none}
+.due-reminder-popup.below::before{bottom:auto;top:-5px}
+ 
+/* =========================================================
+   ★ চিকন HEADER ★
+========================================================= */
+.header{padding:7px 9px 5px}
+========================================================= */
+.rate-popup{left:auto;right:0;width:max-content;min-width:150px;max-width:calc(100vw - 40px);gap:14px}
+.rate-popup::after{right:44px}
 </style>
 </head>
-
+ 
 <body>
-
+ 
 <div class="app">
-
+ 
 <!-- Header -->
 <div class="header">
   <div class="header-inner">
@@ -1528,13 +1560,14 @@ body.select-mode-on .transaction .transaction-right{
         </div>
       </div>
       <div class="header-actions">
+        <button id="noticePill" type="button" class="header-button cn-bell hidden" aria-label="সরানো নোটিস দেখুন" onclick="reopenNotices()"><i>🔔</i><b id="noticePillCount"></b></button>
         <button class="header-button contact-button" onclick="contactWhatsApp()">📞 Contact</button>
         <button id="headerLogout" class="header-button header-logout hidden" onclick="logout()">Logout</button>
       </div>
     </div>
   </div>
 </div>
-
+ 
 <!-- Login -->
 <div id="loginPage" class="container">
   <div class="card">
@@ -1548,10 +1581,13 @@ body.select-mode-on .transaction .transaction-right{
     <div id="loginMessage" class="message"></div>
   </div>
 </div>
-
+ 
 <!-- Customer -->
 <div id="customerPage" class="container hidden">
-
+ 
+  <!-- Notice: সবার উপরে -->
+  <div id="noticeBox" class="hidden" role="status"></div>
+ 
   <!-- Filter -->
   <div class="customer-filter-row">
     <select id="yearFilter" class="filter-box" onchange="applyTransactionFilter()"></select>
@@ -1570,7 +1606,7 @@ body.select-mode-on .transaction .transaction-right{
       <option value="10">November</option>
       <option value="11">December</option>
     </select>
-
+ 
     <div id="customerName" class="customer-name-card">
       <div class="customer-name-info">
         <div id="customerNameText"></div>
@@ -1586,7 +1622,7 @@ body.select-mode-on .transaction .transaction-right{
       </button>
     </div>
   </div>
-
+ 
   <!-- Balance + Rate -->
   <div class="balance-rate-row">
     
@@ -1618,33 +1654,27 @@ body.select-mode-on .transaction .transaction-right{
       <input id="rateAmount" class="rate-input" type="text" inputmode="numeric" autocomplete="off"
         placeholder="💱 রেট জানতে টাকার পরিমান লিখুন" oninput="calculateRate()">
     </div>
-
+ 
     <!-- ★ Due Reminder Popup (পপআপটি এখন একদম শেষে, কার্ডের উপরে ভেসে থাকবে) ★ -->
     <div id="dueReminderPopup" class="due-reminder-popup" role="alert" aria-live="polite">
       <div class="due-reminder-icon">⏰</div>
-      <div class="due-reminder-text">সময়মতো বাকি পরিশোধ করুন,<br>ওভারডিউ চার্জ এড়িয়ে চলুন।</div>
+      <div id="dueReminderText" class="due-reminder-text"></div>
     </div>
   </div>
-
-  <!-- Notice -->
-  <div id="noticeBox" class="notice hidden">
-    <div class="notice-title">📢 Notice</div>
-    <div id="noticeText" class="notice-text"></div>
-  </div>
-
+ 
   <!-- History Header + Select Mode Button -->
   <div class="transaction-history-header">
     <div class="transaction-history-title">Transaction History</div>
     <button id="selectModeBtn" class="select-mode-btn" onclick="toggleSelectMode()">Select Mode</button>
   </div>
-
+ 
   <div id="transactions" class="transactions-scroll"></div>
 </div>
-
+ 
 <div class="footer">Amaya Exchange</div>
-
+ 
 </div>
-
+ 
 <!-- ★ SELECT POPUP (Final) ★ -->
 <div id="miniPopup" class="mini-popup" onclick="toggleSelectExpand(event)">
   <div class="popup-info">
@@ -1666,21 +1696,21 @@ body.select-mode-on .transaction .transaction-right{
     <button class="popup-menu-btn success" onclick="closeSelectMode()">✓ সম্পন্ন</button>
   </div>
 </div>
-
+ 
 <script>
-
+ 
 // ==================================================
 // CONFIG
 // ==================================================
 const API_URL =
 "https://script.google.com/macros/s/AKfycbxv9Y6u320GLBP6Axvzdb8eZpKSkB25Xjbt1656GL-tj5AHuJWjVvdVfp5qRZSu8lfs/exec";
-
+ 
 const CONTACT_WHATSAPP = "8801354304315";
 const RATE_1 = 333.333333;
 const RATE_2 = 363.636363;
 const RATE_3 = 357.142857;
 const REFRESH_TIME = 5000;
-
+ 
 // ==================================================
 // STATE
 // ==================================================
@@ -1691,18 +1721,18 @@ let lastTransactionId = "";
 let allTransactions = [];
 let selectedTransactions = new Set();
 let selectModeOn = false;
-
+ 
 // ==================================================
 // LOCAL CACHE
 // ==================================================
 const LOCAL_CACHE_PREFIX = "amayaExchangeCache_";
 const LOCAL_CUSTOMER_KEY = "customerSession";
-
+ 
 function getCacheKey() {
   if (!currentCustomer?.id) return null;
   return LOCAL_CACHE_PREFIX + String(currentCustomer.id);
 }
-
+ 
 function saveLocalData(data) {
   try {
     const key = getCacheKey();
@@ -1710,7 +1740,7 @@ function saveLocalData(data) {
     localStorage.setItem(key, JSON.stringify({ savedAt: Date.now(), data: data }));
   } catch (error) {}
 }
-
+ 
 function getLocalData() {
   try {
     const key = getCacheKey();
@@ -1722,7 +1752,7 @@ function getLocalData() {
     return parsed.data;
   } catch (error) { return null; }
 }
-
+ 
 // ==================================================
 // FINGERPRINT
 // ==================================================
@@ -1739,7 +1769,7 @@ function createTransactionFingerprint(transactions) {
     agentOption: t.agentOption || ""
   })));
 }
-
+ 
 // ==================================================
 // BANGLA NUMBER
 // ==================================================
@@ -1748,12 +1778,12 @@ function toBn(num){
   const bn = "০১২৩৪৫৬৭৮৯";
   return String(num).replace(/[0-9]/g, d => bn[en.indexOf(d)]);
 }
-
+ 
 // ==================================================
 // DOM
 // ==================================================
 const $ = id => document.getElementById(id);
-
+ 
 const loginPage = $("loginPage");
 const customerPage = $("customerPage");
 const phoneInput = $("phone");
@@ -1763,7 +1793,6 @@ const loginMessage = $("loginMessage");
 const customerNameText = $("customerNameText");
 const customerPhone = $("customerPhone");
 const noticeBox = $("noticeBox");
-const noticeText = $("noticeText");
 const currentDue = $("currentDue");
 const transactionsBox = $("transactions");
 const rateAmount = $("rateAmount");
@@ -1775,14 +1804,14 @@ const monthFilter = $("monthFilter");
 const headerLogout = $("headerLogout");
 const refreshButton = $("refreshButton");
 const selectModeBtn = $("selectModeBtn");
-
+ 
 // ==================================================
 // CONTACT
 // ==================================================
 function contactWhatsApp() {
   window.open("https://wa.me/" + CONTACT_WHATSAPP, "_blank");
 }
-
+ 
 // ==================================================
 // NUMBER HELPERS
 // ==================================================
@@ -1791,57 +1820,57 @@ function convertBanglaNumbers(value) {
   const en = "0123456789";
   return String(value).replace(/[০-৯]/g, d => en[bn.indexOf(d)]);
 }
-
+ 
 function formatAmount(number) {
   return Number(number).toLocaleString("en-IN");
 }
-
+ 
 // ==================================================
 // RATE
 // ==================================================
 function calculateRate() {
   let value = convertBanglaNumbers(rateAmount.value).replace(/[^0-9]/g, "");
   if (!value) { ratePopup.classList.remove("show"); return; }
-
+ 
   const amount = parseInt(value, 10);
   if (!Number.isFinite(amount) || amount <= 0) { ratePopup.classList.remove("show"); return; }
-
+ 
   let rate;
   if (amount < 1000) rate = RATE_1;
   else if (amount % 1000 === 0) rate = RATE_2;
   else rate = RATE_3;
-
+ 
   const kd = amount / rate;
-
+ 
   rateAmount.value = formatAmount(amount);
   ratePopupAmount.textContent = formatAmount(amount) + " Tk";
   ratePopupKD.textContent = kd.toFixed(3) + " KD";
   ratePopup.classList.add("show");
 }
-
+ 
 // ==================================================
 // LOGIN
 // ==================================================
 async function login() {
   const phone = phoneInput.value.trim().replace(/\s+/g, "");
   const password = passwordInput.value.trim();
-
+ 
   if (!phone || !password) {
     showMessage("WhatsApp Number এবং Password দিন", "error");
     return;
   }
-
+ 
   loginButton.disabled = true;
   loginButton.textContent = "Login হচ্ছে...";
-
+ 
   try {
     const url = API_URL + "?action=customerLogin" +
       "&phone=" + encodeURIComponent(phone) +
       "&password=" + encodeURIComponent(password);
-
+ 
     const response = await fetch(url);
     const data = await response.json();
-
+ 
     if (data.success) {
       currentCustomer = data.data?.customer || data.customer;
       if (!currentCustomer?.id) {
@@ -1860,7 +1889,7 @@ async function login() {
     loginButton.textContent = "Login";
   }
 }
-
+ 
 // ==================================================
 // CUSTOMER
 // ==================================================
@@ -1875,10 +1904,9 @@ function showCustomer() {
   loadTransactions(false);
   startAutoRefresh();
   
-  // সবসময় নোটিশ পপআপ দেখাবে
-  showDueReminder();
+  // বাকির রিমাইন্ডার loadNotice() থেকে আসে, এডমিন চালু রাখলে দেখায়
 }
-
+ 
 // ==================================================
 // MANUAL REFRESH
 // ==================================================
@@ -1886,49 +1914,49 @@ function refreshData(btn) {
   btn.classList.add("spinning");
   setTimeout(() => { location.reload(); }, 300);
 }
-
+ 
 // ==================================================
 // ★ DUE REMINDER POPUP (সবসময় দেখাবে)
 // ==================================================
 let dueReminderShown = false;
-
+ 
 function showDueReminder() {
   if (dueReminderShown) return;
-
+ 
   const popup = $("dueReminderPopup");
   if (!popup) return;
-
+ 
   dueReminderShown = true;
-
+ 
   setTimeout(() => {
     popup.classList.add("show");
   }, 600);
-
+ 
   // বাইরে ক্লিক করলে বন্ধ
   setTimeout(() => {
     document.addEventListener("click", onOutsideClickDueReminder, true);
   }, 900);
 }
-
+ 
 function onOutsideClickDueReminder(e) {
   const popup = $("dueReminderPopup");
-  if (!popup || !popup.classList.contains("show")) return;
+  if (!popup || !popup.classList.contains("show") || popup.classList.contains("pinned")) return;
   if (popup.contains(e.target)) return; // ভেতরে ক্লিক → বন্ধ হবে না
   hideDueReminder();
 }
-
+ 
 function hideDueReminder() {
   const popup = $("dueReminderPopup");
   if (!popup) return;
   popup.classList.remove("show");
   document.removeEventListener("click", onOutsideClickDueReminder, true);
 }
-
+ 
 // ESC কী চাপলেও বন্ধ
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") hideDueReminder();
+  if (e.key === "Escape" && !$("dueReminderPopup").classList.contains("pinned")) hideDueReminder();
 });
-
+ 
 // ==================================================
 // SELECT MODE
 // ==================================================
@@ -1943,7 +1971,7 @@ function toggleSelectMode() {
     updateSelectPopup();
   }
 }
-
+ 
 function exitSelectMode() {
   selectModeOn = false;
   document.body.classList.remove("select-mode-on");
@@ -1951,32 +1979,32 @@ function exitSelectMode() {
   selectModeBtn.textContent = "Select Mode";
   closeSelectMode();
 }
-
+ 
 // ==================================================
 // ★ SELECT POPUP — FINAL
 // ==================================================
 function updateSelectPopup() {
   const popup = $("miniPopup");
   if (!popup) return;
-
+ 
   if (!selectModeOn || selectedTransactions.size === 0) {
     hideSelectPopup();
     return;
   }
-
+ 
   const calc = calcSelected();
   const mode = calc.allSame ? "confirm" : "warning";
-
+ 
   const totalEl = $("popupTotal");
   totalEl.className = "popup-total " + mode;
   totalEl.innerHTML = (calc.totalKD < 0 ? '−' : '') + Math.abs(calc.totalKD).toFixed(3) + '<small>KD</small>';
-
+ 
   $("popupCount").textContent = toBn(calc.count) + ' টি নির্বাচিত';
-
+ 
   const iconEl = $("popupIcon");
   iconEl.className = "popup-icon " + mode;
   iconEl.textContent = calc.allSame ? "✓" : "⚠️";
-
+ 
   const badgeEl = $("popupBadge");
   if (calc.allSame) {
     badgeEl.className = "popup-badge confirm";
@@ -1985,33 +2013,33 @@ function updateSelectPopup() {
     badgeEl.className = "popup-badge warning";
     badgeEl.textContent = "⚠️ " + toBn(calc.uniqueDescs.length) + " আলাদা";
   }
-
+ 
   renderPopupStatus(calc);
-
+ 
   popup.classList.add("show");
 }
-
+ 
 function calcSelected() {
   let totalKD = 0;
   const selectedTransactionsList = [];
-
+ 
   allTransactions.forEach(t => {
     const key = t.transactionId || JSON.stringify(t);
     if (!selectedTransactions.has(key)) return;
-
+ 
     const kd = Number(t.kdAmount || 0);
     const type = String(t.type || '').trim();
-
+ 
     if (type === 'পেমেন্ট') totalKD -= kd;
     else totalKD += kd;
-
+ 
     selectedTransactionsList.push(t);
   });
-
+ 
   const uniqueDescs = new Set(
     selectedTransactionsList.map(t => String(t.description || '').trim())
   );
-
+ 
   return {
     count: selectedTransactions.size,
     totalKD: totalKD,
@@ -2020,12 +2048,12 @@ function calcSelected() {
     uniqueDescs: Array.from(uniqueDescs)
   };
 }
-
+ 
 function renderPopupStatus(calc) {
   const el = $("popupStatus");
   if (!el) return;
   if (calc.transactions.length === 0) { el.innerHTML = ''; return; }
-
+ 
   if (calc.allSame) {
     const desc = calc.uniqueDescs[0] || '(No description)';
     el.innerHTML = `
@@ -2056,7 +2084,7 @@ function renderPopupStatus(calc) {
     `;
   }
 }
-
+ 
 function hideSelectPopup() {
   const popup = $("miniPopup");
   if (!popup) return;
@@ -2064,7 +2092,7 @@ function hideSelectPopup() {
   const ex = $("popupExpand");
   if (ex) ex.textContent = '▲';
 }
-
+ 
 function toggleSelectExpand(event) {
   const popup = $("miniPopup");
   if (!popup || !popup.classList.contains("show")) return;
@@ -2073,7 +2101,7 @@ function toggleSelectExpand(event) {
   const ex = $("popupExpand");
   if (ex) ex.textContent = isExpanded ? '▼' : '▲';
 }
-
+ 
 function clearAllSelected() {
   selectedTransactions.clear();
   document.querySelectorAll(".transaction.selected").forEach(el => {
@@ -2081,7 +2109,7 @@ function clearAllSelected() {
   });
   hideSelectPopup();
 }
-
+ 
 function closeSelectMode() {
   // ১. সিলেক্ট করা সব ডাটা মুছে ফেলবে
   selectedTransactions.clear();
@@ -2093,7 +2121,7 @@ function closeSelectMode() {
   
   // ৩. মিনি পপআপটি বন্ধ করে দেবে
   hideSelectPopup();
-
+ 
   // ৪. ★ নতুন যোগ করা অংশ: সিলেক্ট মোড পুরোপুরি বন্ধ করে দেবে (Done এর মতো) ★
   selectModeOn = false;
   document.body.classList.remove("select-mode-on");
@@ -2103,7 +2131,7 @@ function closeSelectMode() {
     selectModeBtn.textContent = "Select Mode";
   }
 }
-
+ 
 // ==================================================
 // LOCAL TRANSACTIONS
 // ==================================================
@@ -2111,23 +2139,23 @@ function loadLocalTransactions() {
   if (!currentCustomer) return;
   const localData = getLocalData();
   if (!localData) return;
-
+ 
   const due = Number(localData.currentDue || 0);
   currentDue.textContent = due.toFixed(3);
-
+ 
   const transactions = localData.transactions || [];
   allTransactions = Array.isArray(transactions) ? transactions : [];
-
+ 
   if (!allTransactions.length) {
     transactionsBox.innerHTML = '<div class="message loading">কোনো লেনদেন পাওয়া যায়নি</div>';
     return;
   }
-
+ 
   lastTransactionId = createTransactionFingerprint(allTransactions);
   buildYearFilter(allTransactions);
   applyTransactionFilter();
 }
-
+ 
 // ==================================================
 // AUTO REFRESH
 // ==================================================
@@ -2139,77 +2167,144 @@ function startAutoRefresh() {
     }
   }, REFRESH_TIME);
 }
-
+ 
 function stopAutoRefresh() {
   if (refreshTimer) {
     clearInterval(refreshTimer);
     refreshTimer = null;
   }
 }
-
+ 
 // ==================================================
 // NOTICE
+// notice = {id, text, urgent, until:'YYYY-MM-DD'|'', off, updatedAt}
+// হলুদ (সাধারণ): ✕ বা পাশে চাপ দিলে সরে, রিফ্রেশে ফিরে আসে।
+// লাল (urgent): এডমিন বন্ধ না করা পর্যন্ত থাকে।
 // ==================================================
+let notices = [];
+let reminderKey = "";
+const closedNotices = new Set();
+const closeKey = n => n.id + "|" + n.updatedAt;
+const isClosed = n => !n.urgent && closedNotices.has(closeKey(n));
+ 
+// শুধু কাস্টমারের, চালু ও মেয়াদ আছে এমন নোটিস। জরুরি আগে, তারপর নতুন আগে
+function setNotices(list) {
+  const d = new Date();
+  const today = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  notices = (Array.isArray(list) ? list : [])
+    .filter(n => !n.off && (!n.until || n.until >= today))
+    .sort((a, b) => (b.urgent ? 1 : 0) - (a.urgent ? 1 : 0) || String(b.updatedAt).localeCompare(String(a.updatedAt)));
+  renderNotices();
+}
+ 
+function renderNotices() {
+  const open = notices.filter(n => !isClosed(n));
+  noticeBox.className = open.length ? "cn-list" : "hidden";
+  const html = open.map(n =>
+    `<div class="cn${n.urgent ? " urgent" : ""}"><p>${n.urgent ? "⚠️" : "📢"} ${escapeHTML(n.text)}</p>` +
+    (n.urgent ? "" : `<button type="button" aria-label="নোটিস বন্ধ করুন" onclick="closeNotice(${notices.indexOf(n)})">✕</button>`) + `</div>`).join("");
+  if (noticeBox.dataset.html !== html) { noticeBox.dataset.html = html; noticeBox.innerHTML = html; }
+  // সরিয়ে রাখা নোটিস কয়টা, বোতামে লাল সংখ্যায় দেখায়
+  const hiddenCount = notices.length - open.length;
+  $("noticePill").classList.toggle("hidden", !hiddenCount);
+  $("noticePillCount").textContent = toBn(hiddenCount);
+}
+ 
+function closeNotice(index) {
+  closedNotices.add(closeKey(notices[index]));
+  renderNotices();
+}
+ 
+// হলুদ নোটিসের বাইরে চাপ দিলে সব হলুদ নোটিস সরে যায়
+document.addEventListener("click", e => {
+  if (e.target.closest(".cn:not(.urgent), #noticePill")) return;
+  const open = notices.filter(n => !n.urgent && !isClosed(n));
+  if (!open.length) return;
+  open.forEach(n => closedNotices.add(closeKey(n)));
+  renderNotices();
+}, true);
+ 
+function reopenNotices() {
+  closedNotices.clear();
+  renderNotices();
+}
+ 
+// বাকির রিমাইন্ডার: reminder = {on, text, pin}, এডমিন থেকে আসে
+function applyReminder(r) {
+  const key = JSON.stringify(r || null);
+  if (key === reminderKey && dueReminderShown) return;
+  reminderKey = key;
+  const popup = $("dueReminderPopup"), row = document.querySelector(".balance-rate-row");
+  hideDueReminder();
+  dueReminderShown = false;
+  if (!r || !r.on || !String(r.text || "").trim()) return;
+  $("dueReminderText").textContent = r.text;
+  popup.classList.toggle("pinned", !!r.pin);
+  popup.classList.remove("below");
+  row.appendChild(popup);
+  if (r.pin || popup.offsetHeight > 50) { popup.classList.add("below"); row.after(popup); }
+  showDueReminder();
+}
+ 
 async function loadNotice() {
   try {
     const response = await fetch(API_URL + "?action=notice", { cache: "no-store" });
     const data = await response.json();
-    const notice = data.data?.notice ?? data.notice;
-    if (notice && String(notice).trim() !== "") {
-      noticeText.textContent = notice;
-      noticeBox.classList.remove("hidden");
-    } else {
-      noticeBox.classList.add("hidden");
-    }
+    if (!data.success || !currentCustomer) return;
+    if (Array.isArray(data.data?.notices)) setNotices(data.data.notices);
+    applyReminder(data.data?.reminder);
   } catch (error) {}
 }
-
+ 
 // ==================================================
 // LOAD TRANSACTIONS
 // ==================================================
 async function loadTransactions(firstLoad) {
   if (!currentCustomer || loadingTransactions) return;
   loadingTransactions = true;
-
+ 
   if (firstLoad && !getLocalData()) {
     transactionsBox.innerHTML = '<div class="message loading">লেনদেন লোড হচ্ছে...</div>';
   }
-
+ 
   try {
     const url = API_URL + "?action=transactions&customerId=" + encodeURIComponent(currentCustomer.id);
     const response = await fetch(url, { cache: "no-store" });
     const data = await response.json();
-
+ 
     if (!data.success) {
       if (firstLoad && !allTransactions.length) {
         transactionsBox.innerHTML = '<div class="message error">লেনদেন লোড হয়নি</div>';
       }
       return;
     }
-
+ 
     const result = data.data || {};
     const due = Number(result.currentDue || 0);
     const transactions = result.transactions || [];
     const cleanTransactions = Array.isArray(transactions) ? transactions : [];
-
+ 
+    // নোটিস লেনদেনের উত্তরের সাথেই আসে, সার্ভারে বাড়তি অনুরোধ লাগে না
+    if (Array.isArray(result.notices)) { setNotices(result.notices); applyReminder(result.reminder); }
+ 
     saveLocalData({ currentDue: due, transactions: cleanTransactions });
-
+ 
     const dueText = due.toFixed(3);
     if (currentDue.textContent !== dueText) {
       currentDue.textContent = dueText;
     }
-
+ 
     const newFingerprint = createTransactionFingerprint(cleanTransactions);
     const dataChanged = newFingerprint !== lastTransactionId;
-
+ 
     allTransactions = cleanTransactions;
-
+ 
     if (!allTransactions.length) {
       transactionsBox.innerHTML = '<div class="message loading">কোনো লেনদেন পাওয়া যায়নি</div>';
       lastTransactionId = newFingerprint;
       return;
     }
-
+ 
     if (firstLoad || dataChanged) {
       lastTransactionId = newFingerprint;
       buildYearFilter(allTransactions);
@@ -2223,7 +2318,7 @@ async function loadTransactions(firstLoad) {
     loadingTransactions = false;
   }
 }
-
+ 
 // ==================================================
 // YEAR FILTER
 // ==================================================
@@ -2233,14 +2328,14 @@ function buildYearFilter(transactions) {
     const parsed = parseTransactionDate(t.date);
     if (parsed) years.add(parsed.getFullYear());
   });
-
+ 
   const sortedYears = Array.from(years).sort((a, b) => b - a);
   if (!sortedYears.length) return;
-
+ 
   const now = new Date();
   const currentYear = now.getFullYear();
   const currentMonth = now.getMonth();
-
+ 
   yearFilter.innerHTML = "";
   sortedYears.forEach(year => {
     const option = document.createElement("option");
@@ -2248,25 +2343,25 @@ function buildYearFilter(transactions) {
     option.textContent = String(year);
     yearFilter.appendChild(option);
   });
-
+ 
   if (sortedYears.includes(currentYear)) {
     yearFilter.value = String(currentYear);
   } else {
     yearFilter.value = String(sortedYears[0]);
   }
-
+ 
   monthFilter.value = String(currentMonth);
 }
-
+ 
 // ==================================================
 // DATE
 // ==================================================
 function parseTransactionDate(value) {
   if (!value) return null;
-
+ 
   const text = String(value).trim();
   const match = text.match(/^(\d{1,2})[-\/](Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[-\/](\d{4})$/i);
-
+ 
   if (match) {
     const day = parseInt(match[1], 10);
     const monthText = match[2].toLowerCase();
@@ -2275,11 +2370,11 @@ function parseTransactionDate(value) {
     const month = months.indexOf(monthText);
     if (month >= 0) return new Date(year, month, day);
   }
-
+ 
   const fallback = new Date(text);
   return isNaN(fallback.getTime()) ? null : fallback;
 }
-
+ 
 // ==================================================
 // FILTER
 // ==================================================
@@ -2288,12 +2383,12 @@ function applyTransactionFilter() {
     transactionsBox.innerHTML = '<div class="message loading">কোনো লেনদেন পাওয়া যায়নি</div>';
     return;
   }
-
+ 
   const selectedYear = Number(yearFilter.value);
   const selectedMonth = monthFilter.value;
-
+ 
   let filtered;
-
+ 
   if (selectedMonth === "all") {
     filtered = allTransactions.filter(t => {
       const date = parseTransactionDate(t.date);
@@ -2306,16 +2401,16 @@ function applyTransactionFilter() {
       return date && date.getFullYear() === selectedYear && date.getMonth() === month;
     });
   }
-
+ 
   renderTransactions(filtered);
 }
-
+ 
 // ==================================================
 // SELECTION
 // ==================================================
 function toggleSelection(transactionKey, element) {
   if (!selectModeOn) return;
-
+ 
   if (selectedTransactions.has(transactionKey)) {
     selectedTransactions.delete(transactionKey);
     element.classList.remove("selected");
@@ -2325,7 +2420,7 @@ function toggleSelection(transactionKey, element) {
   }
   updateSelectPopup();
 }
-
+ 
 // ==================================================
 // RENDER — Premium Cards
 // ==================================================
@@ -2334,7 +2429,7 @@ function renderTransactions(transactions) {
     transactionsBox.innerHTML = '<div class="message loading">এই সময়ে কোনো লেনদেন পাওয়া যায়নি</div>';
     return;
   }
-
+ 
   const balanceMap = new Map();
   const chronological = [...allTransactions].sort((a, b) => {
     const da = parseTransactionDate(a.date);
@@ -2344,7 +2439,7 @@ function renderTransactions(transactions) {
     if (diff !== 0) return diff;
     return String(a.transactionId || '').localeCompare(String(b.transactionId || ''));
   });
-
+ 
   let running = 0;
   chronological.forEach(t => {
     const kd = Number(t.kdAmount || 0);
@@ -2355,30 +2450,30 @@ function renderTransactions(transactions) {
     }
     balanceMap.set(t.transactionId || JSON.stringify(t), Math.max(0, running));
   });
-
+ 
   const fragment = document.createDocumentFragment();
-
+ 
   for (const t of transactions) {
     const typeRaw = String(t.type || '').trim();
     const isDue = typeRaw === 'বাকি';
     const isPayment = typeRaw === 'পেমেন্ট';
     const isCash = typeRaw === 'নগদ';
-
+ 
     const item = document.createElement("div");
-
+ 
     if (isPayment) item.className = 'transaction paid-type';
     else if (isCash) item.className = 'transaction cash-type';
     else item.className = 'transaction due-type';
-
+ 
     const selectKey = t.transactionId || JSON.stringify(t);
     if (selectedTransactions.has(selectKey)) {
       item.classList.add("selected");
     }
     item.dataset.key = selectKey;
-
+ 
     const parsedDate = parseTransactionDate(t.date);
     let day = "", month = "", year = "";
-
+ 
     if (parsedDate) {
       day = String(parsedDate.getDate()).padStart(2, "0");
       month = parsedDate.toLocaleString("en-US", { month: "long" });
@@ -2386,37 +2481,37 @@ function renderTransactions(transactions) {
     } else {
       day = t.date || "";
     }
-
+ 
     const kdAmount = Number(t.kdAmount || 0);
     const sign = isPayment ? "−" : "+";
     const amtText = sign + kdAmount.toFixed(3) + " KD";
-
+ 
     let noteText = t.note || "";
     const bdAmount = t.bdAmount;
-
+ 
     const allowedNotes = ["bkash", "nagad", "recharge", "electricity"];
     const noteLower = String(t.note || "").toLowerCase();
     const showBdAmount = allowedNotes.some(keyword => noteLower.includes(keyword));
-
+ 
     if (showBdAmount && bdAmount !== "" && bdAmount !== null && bdAmount !== undefined && Number(bdAmount) !== 0) {
       const tk = Number(String(bdAmount).replace(/,/g, "")).toLocaleString("en-IN");
       noteText = noteText ? noteText + " • " + tk + " Tk" : tk + " Tk";
     }
-
+ 
     const pinNumber = t.agentOption || "";
     const tKey = t.transactionId || JSON.stringify(t);
     const runningBal = balanceMap.get(tKey) || 0;
     const description = String(t.description || '').trim();
-
+ 
     const dateHTML =
       `<div class="transaction-date">` +
         `<span class="d">${escapeHTML(day)}</span>` +
         `<span class="m">${escapeHTML(month)}</span>` +
         `<span class="y">${escapeHTML(year)}</span>` +
       `</div>`;
-
+ 
     const lineHTML = `<div class="transaction-line"></div>`;
-
+ 
     const midHTML =
       `<div class="transaction-mid">` +
         `<span class="transaction-amt">${amtText}</span>` +
@@ -2426,9 +2521,9 @@ function renderTransactions(transactions) {
           (description ? `<span class="desc-pill">${escapeHTML(description)}</span>` : "") +
         `</div>` +
       `</div>`;
-
+ 
     let rightHTML = "";
-
+ 
     if (isDue && pinNumber) {
       rightHTML =
         `<div class="transaction-right">` +
@@ -2458,63 +2553,65 @@ function renderTransactions(transactions) {
     } else {
       rightHTML = `<div class="transaction-right"></div>`;
     }
-
+ 
     item.innerHTML =
       `<span class="select-check">✓</span>` +
       dateHTML + lineHTML + midHTML + rightHTML;
-
+ 
     item.addEventListener("click", () => {
       if (!selectModeOn) return;
       toggleSelection(selectKey, item);
     });
-
+ 
     fragment.appendChild(item);
   }
-
+ 
   transactionsBox.replaceChildren(fragment);
 }
-
+ 
 // ==================================================
 // LOGOUT
 // ==================================================
 function logout() {
   stopAutoRefresh();
   localStorage.removeItem(LOCAL_CUSTOMER_KEY);
-
+ 
   currentCustomer = null;
   lastTransactionId = "";
   allTransactions = [];
   selectedTransactions.clear();
   selectModeOn = false;
   dueReminderShown = false;
-
+ 
   document.body.classList.remove("select-mode-on");
   if (selectModeBtn) {
     selectModeBtn.classList.remove("active");
     selectModeBtn.textContent = "Select Mode";
   }
-
+ 
   hideSelectPopup();
   hideDueReminder();
-
+  closedNotices.clear();
+  setNotices([]);
+ 
   customerPage.classList.add("hidden");
   loginPage.classList.remove("hidden");
   headerLogout.classList.add("hidden");
-
+ 
   phoneInput.value = "";
   passwordInput.value = "";
   rateAmount.value = "";
   ratePopup.classList.remove("show");
   loginMessage.textContent = "";
 }
-
+ 
 // ==================================================
 // SESSION
 // ==================================================
 function checkSavedLogin() {
   const saved = localStorage.getItem(LOCAL_CUSTOMER_KEY);
   if (!saved) return;
-
+ 
   try {
     currentCustomer = JSON.parse(saved);
     if (currentCustomer && currentCustomer.id && currentCustomer.name) {
@@ -2524,7 +2621,7 @@ function checkSavedLogin() {
     localStorage.removeItem(LOCAL_CUSTOMER_KEY);
   }
 }
-
+ 
 // ==================================================
 // MESSAGE
 // ==================================================
@@ -2532,7 +2629,7 @@ function showMessage(text, type) {
   loginMessage.textContent = text;
   loginMessage.className = "message " + (type || "");
 }
-
+ 
 // ==================================================
 // ESCAPE HTML
 // ==================================================
@@ -2544,14 +2641,14 @@ function escapeHTML(text) {
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#039;");
 }
-
+ 
 // ==================================================
 // START
 // ==================================================
 checkSavedLogin();
-
+ 
 </script>
-
+ 
 <script>
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", async () => {
@@ -2562,6 +2659,7 @@ if ("serviceWorker" in navigator) {
   });
 }
 </script>
-
+ 
 </body>
 </html>
+ 
