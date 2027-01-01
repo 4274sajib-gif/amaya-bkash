@@ -1753,6 +1753,24 @@ function getLocalData() {
   } catch (error) { return null; }
 }
  
+// নোটিস ও বাকির রিমাইন্ডার লোকালে থাকে, সার্ভারে বদলালে নতুনটা বসে
+function saveLocalNotice(notices, reminder) {
+  try {
+    const key = getCacheKey();
+    if (!key) return;
+    localStorage.setItem(key + "_notice", JSON.stringify({ notices: notices, reminder: reminder || null }));
+  } catch (error) {}
+}
+ 
+function loadLocalNotice() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(getCacheKey() + "_notice"));
+    if (!saved || !Array.isArray(saved.notices)) return;
+    setNotices(saved.notices);
+    applyReminder(saved.reminder);
+  } catch (error) {}
+}
+ 
 // ==================================================
 // FINGERPRINT
 // ==================================================
@@ -1899,8 +1917,8 @@ function showCustomer() {
   customerNameText.textContent = currentCustomer.name || "";
   customerPhone.textContent = currentCustomer.phone || "";
   headerLogout.classList.remove("hidden");
+  loadLocalNotice();
   loadLocalTransactions();
-  loadNotice();
   loadTransactions(false);
   startAutoRefresh();
   
@@ -1929,7 +1947,7 @@ function showDueReminder() {
   dueReminderShown = true;
  
   setTimeout(() => {
-    popup.classList.add("show");
+    if (dueReminderShown) popup.classList.add("show");
   }, 600);
  
   // বাইরে ক্লিক করলে বন্ধ
@@ -2183,6 +2201,7 @@ function stopAutoRefresh() {
 // ==================================================
 let notices = [];
 let reminderKey = "";
+let noticeAsked = false;
 const closedNotices = new Set();
 const closeKey = n => n.id + "|" + n.updatedAt;
 const isClosed = n => !n.urgent && closedNotices.has(closeKey(n));
@@ -2251,7 +2270,10 @@ async function loadNotice() {
     const response = await fetch(API_URL + "?action=notice", { cache: "no-store" });
     const data = await response.json();
     if (!data.success || !currentCustomer) return;
-    if (Array.isArray(data.data?.notices)) setNotices(data.data.notices);
+    if (Array.isArray(data.data?.notices)) {
+      setNotices(data.data.notices);
+      saveLocalNotice(data.data.notices, data.data.reminder);
+    }
     applyReminder(data.data?.reminder);
   } catch (error) {}
 }
@@ -2285,7 +2307,8 @@ async function loadTransactions(firstLoad) {
     const cleanTransactions = Array.isArray(transactions) ? transactions : [];
  
     // নোটিস লেনদেনের উত্তরের সাথেই আসে, সার্ভারে বাড়তি অনুরোধ লাগে না
-    if (Array.isArray(result.notices)) { setNotices(result.notices); applyReminder(result.reminder); }
+    if (Array.isArray(result.notices)) { setNotices(result.notices); applyReminder(result.reminder); saveLocalNotice(result.notices, result.reminder); }
+    else if (!noticeAsked) { noticeAsked = true; loadNotice(); } // হিসাবের সাথে নোটিস না এলে তবেই আলাদা অনুরোধ, একবার
  
     saveLocalData({ currentDue: due, transactions: cleanTransactions });
  
@@ -2592,6 +2615,7 @@ function logout() {
   hideSelectPopup();
   hideDueReminder();
   closedNotices.clear();
+  noticeAsked = false;
   setNotices([]);
  
   customerPage.classList.add("hidden");
@@ -2662,4 +2686,3 @@ if ("serviceWorker" in navigator) {
  
 </body>
 </html>
- 
